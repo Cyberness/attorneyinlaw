@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" role="img" aria-label="Лис-юрист в жёлтом пиджаке подмигивает">
+  <!-- Original mascot: a winking fox in a loud yellow suit. -->
+  <!-- neck -->
+  <rect x="128" y="200" width="44" height="50" fill="#E06A12"/>
+  <!-- jacket -->
+  <path d="M40 340 Q45 255 150 238 Q255 255 260 340 Z" fill="#FFD400" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+  <!-- shirt -->
+  <path d="M118 242 L150 312 L182 242 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- lapels -->
+  <path d="M118 242 L150 312 L122 340 L98 262 Z" fill="#E8B800" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M182 242 L150 312 L178 340 L202 262 Z" fill="#E8B800" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- pocket square -->
+  <path d="M206 290 L232 290 L226 276 L219 286 L213 274 Z" fill="#E4002B" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="204" y1="292" x2="236" y2="292" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+  <!-- bow tie -->
+  <path d="M150 250 L120 236 L120 266 Z" fill="#E4002B" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 250 L180 236 L180 266 Z" fill="#E4002B" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="142" y="242" width="16" height="16" rx="4" fill="#B3001F" stroke="#1A1A1A" stroke-width="4"/>
+  <!-- ears -->
+  <path d="M78 104 L92 18 L144 74 Z" fill="#F07A1A" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M222 104 L208 18 L156 74 Z" fill="#F07A1A" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M94 88 L100 44 L126 74 Z" fill="#3A1E0A"/>
+  <path d="M206 88 L200 44 L174 74 Z" fill="#3A1E0A"/>
+  <!-- head -->
+  <path d="M64 112 Q70 58 150 58 Q230 58 236 112 Q240 152 202 178 L150 222 L98 178 Q60 152 64 112 Z" fill="#F07A1A" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+  <!-- white cheeks / muzzle -->
+  <path d="M68 128 Q100 150 150 160 Q200 150 232 128 Q228 160 202 178 L150 222 L98 178 Q72 160 68 128 Z" fill="#FFF6E8"/>
+  <path d="M64 112 Q70 58 150 58 Q230 58 236 112 Q240 152 202 178 L150 222 L98 178 Q60 152 64 112 Z" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linejoin="round"/>
+  <!-- raised eyebrow (left) and flat brow (right) -->
+  <path d="M96 102 Q114 86 134 98" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M166 110 Q184 104 204 110" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>
+  <!-- open eye -->
+  <ellipse cx="116" cy="122" rx="14" ry="16" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="4"/>
+  <circle cx="120" cy="124" r="7" fill="#1A1A1A"/>
+  <circle cx="123" cy="120" r="2.5" fill="#FFFFFF"/>
+  <!-- wink -->
+  <path d="M170 126 Q185 116 200 126" fill="none" stroke="#1A1A1A" stroke-width="6" stroke-linecap="round"/>
+  <!-- nose -->
+  <ellipse cx="150" cy="198" rx="13" ry="9" fill="#1A1A1A"/>
+  <ellipse cx="146" cy="195" rx="4" ry="2.5" fill="#FFFFFF" opacity=".7"/>
+  <!-- smirk -->
+  <path d="M128 172 Q150 184 176 164" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M172 160 L180 168" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+  <!-- sparkle (that winning smile) -->
+  <path d="M236 150 L242 136 L248 150 L262 156 L248 162 L242 176 L236 162 L222 156 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round"/>
+</svg>
