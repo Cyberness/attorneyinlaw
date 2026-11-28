@@ -16,7 +16,7 @@ with a dashed red outline. Find them all with:
     grep -n 'class="ph"' *.html
 
 Also:
-- **Phone** `8 (918) 416-49-51` was read off the office photo; confirm it (search `7918416xxxx`).
+- **Phone** `8 (918) 416-49-51` was read off the office photo; confirm it (search `79184164951`).
 - **Testimonials** are samples. Replace with real reviews (with the clients' consent) or remove.
 - **Contact form**: GitHub Pages can't receive forms. Create a form at formspree.io (or similar)
   and put its address in the form's `action` in `contact.html`.
